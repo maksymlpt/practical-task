@@ -1,0 +1,58 @@
+{
+  "name": "atm-int",
+  "version": "1.0.0",
+  "description": "Automated Testing Mentoring with JS: Intermediate",
+  "private": true,
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "report:junit:path": "echo reports/junit/results.xml",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier . --check",
+    "format:fix": "prettier . --write",
+    "test:web": "playwright test", 
+    "test:ipad": "playwright test --config=playwright.mobile.config.ts --project=ipad",
+    "test:iphone": "playwright test --config=playwright.mobile.config.ts --project=iphone",
+    "test:mobile": "playwright test --config=playwright.mobile.config.ts"
+  },
+  "license": "EPAM Systems",
+  "dependencies": {
+    "csv-file-validator": "^2.2.0",
+    "lodash": "^4.17.21"
+  },
+  "engines": {
+    "node": "14"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@reportportal/agent-js-playwright": "^5.2.2",
+    "@reportportal/client-javascript": "^5.4.1",
+    "@types/jquery": "^3.5.33",
+    "@types/node": "^24.5.2",
+    "@typescript-eslint/eslint-plugin": "^8.44.1",
+    "@typescript-eslint/parser": "^8.44.1",
+    "allure-commandline": "^2.34.1",
+    "allure-playwright": "^3.4.1",
+    "chromedriver": "^140.0.3",
+    "dotenv": "^17.2.2",
+    "eslint": "^9.36.0",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-playwright": "^2.2.2",
+    "eslint-plugin-prettier": "^5.5.4",
+    "globals": "^16.4.0",
+    "moment": "^2.30.1",
+    "prettier": "^3.6.2",
+    "tsx": "^4.20.5",
+    "typescript": "^5.9.2",
+    "typescript-eslint": "^8.44.1"
+  },
+  "main": "wdio.conf.js",
+  "repository": {
+    "type": "git",
+    "url": "https://git.epam.com/maksym_laptii/atm-js-intermediate-ml.git"
+  },
+  "keywords": [],
+  "author": ""
+}

@@ -1,0 +1,24 @@
+{
+  "languageCode": "en",
+  "languageName": "English",
+  "header": {
+    "titles": [
+      "Overview", 
+      "Solutions", 
+      "Products", 
+      "Pricing", 
+      "Resources", 
+      "Docs", 
+      "Support"
+    ]
+  },
+  "footer": {
+    "titles": [
+      "Why Google", 
+      "Products and pricing", 
+      "Solutions", 
+      "Resources", 
+      "Engage"
+    ]
+  }
+}

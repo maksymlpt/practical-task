@@ -1,0 +1,24 @@
+{
+  "languageCode": "es",
+  "languageName": "Español",
+  "header": {
+    "titles": [
+      "Información general",
+      "Soluciones",
+      "Productos",
+      "Precios",
+      "Recursos",
+      "Documentos",
+      "Asistencia"
+    ]
+  },
+  "footer": {
+    "titles": [
+      "Por qué elegir Google",
+      "Productos y precios",
+      "Soluciones",
+      "Recursos",
+      "Engage"
+    ]
+      }
+    }
