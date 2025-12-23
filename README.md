@@ -1,4 +1,4 @@
-# atm-js-intermediate — E2E Tests (TypeScript + Playwright)
+# E2E Tests (TypeScript + Playwright)
 
 # Playwright Test Automation Framework
 
@@ -77,11 +77,3 @@ npm run test:mobile
 ├─ tsconfig.json
 └─ wdio.conf.js
 
-To contribute:
-
-    Fork the repository
-    Create a new branch (git checkout -b feature)
-    Make your changes
-    Commit your changes (git commit -am 'Add feature')
-    Push to the branch (git push origin feature)
-    Create a new Pull Request
